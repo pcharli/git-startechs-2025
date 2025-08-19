@@ -1,0 +1,12 @@
+[data-theme='dark'] {
+  --main-background-color: #292525;
+  --element-background-color: #181616;
+  --box-shadow-color: #111;
+  --main-font-color: #fff;
+}
+[data-theme='light'] {
+  --main-background-color: #c6bbbb;
+  --element-background-color: #969191;
+  --box-shadow-color: #585656;
+  --main-font-color: #000;
+}

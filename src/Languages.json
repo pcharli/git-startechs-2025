@@ -1,0 +1,18 @@
+{
+    "en": {
+        "logo": "logo",
+        "home": "home",
+        "about": "about",
+        "aboutUs": "about us",
+        "test": "test",
+        "linkedIn": "linked in"
+    },
+    "ar": {
+        "logo": "لوغو",
+        "home": "الرئيسية",
+        "about": "حول",
+        "aboutUs": "من نحن",
+        "test": "اختبار",
+        "linkedIn": "لنكيد ان"
+    }
+}
